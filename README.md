@@ -2,9 +2,9 @@
 
 Clips behind the compare page for *Where Does a VLM Robot Agent Still Need Explicit 3D?* (16-825 Learning for 3D Vision, Fall 2026, CMU).
 
-Layout: `<task>/<setting>/<method>_run<N>.gif`. Settings: `plain`, `visual_blue_box`, `clutter`, `randomized` (random clutter and textures). Methods: `ours` (VLM + depth tool), `taskframe` (task-frame policy), `table_plane`, `vlm_predicts_depth`, `gt_contacts` (executor on ground-truth contacts), `expert` (RoboTwin 2.0 demo).
+Layout: `<task>/<setting>/<method>_run<N>.gif`. Settings: `plain`, `randomized` (random clutter and textures); peg insertion also has `darker`, `green_peg`, `blue_box`, `green_peg_blue_box`, `clutter_4_objects`, `clutter_8_objects`, `smaller_peg`, `larger_peg`. Methods: `ours` (VLM + depth tool), `taskframe` (task-frame policy), `table_plane`, `vlm_predicts_depth`, `gt_contacts` (executor on ground-truth contacts), `expert` (RoboTwin 2.0 demo).
 
-Peg insertion clips are key frames (start, grasp, align, insert). `randomized` clips are illustrations; our agent was not scored on those scenes.
+Peg insertion `ours` clips are key frames from still strips (start, grasp, align, insert); `taskframe` clips are full rollouts (left: camera view, right: close-up of the hole). `randomized` clips are illustrations; our agent was not scored on those scenes.
 
 ## Hit block with hammer
 
@@ -13,13 +13,18 @@ Peg insertion clips are key frames (start, grasp, align, insert). `randomized` c
 
 ## Peg insertion
 
-- [peg_insertion/clutter/taskframe_run1_4_objects.gif](peg_insertion/clutter/taskframe_run1_4_objects.gif)
-- [peg_insertion/clutter/taskframe_run2_8_objects.gif](peg_insertion/clutter/taskframe_run2_8_objects.gif)
+- [peg_insertion/blue_box/ours_run1.gif](peg_insertion/blue_box/ours_run1.gif)
+- [peg_insertion/blue_box/ours_run2.gif](peg_insertion/blue_box/ours_run2.gif)
+- [peg_insertion/blue_box/taskframe_run1.gif](peg_insertion/blue_box/taskframe_run1.gif)
+- [peg_insertion/clutter_4_objects/taskframe_run1.gif](peg_insertion/clutter_4_objects/taskframe_run1.gif)
+- [peg_insertion/clutter_8_objects/taskframe_run1.gif](peg_insertion/clutter_8_objects/taskframe_run1.gif)
+- [peg_insertion/darker/taskframe_run1.gif](peg_insertion/darker/taskframe_run1.gif)
+- [peg_insertion/green_peg/taskframe_run1.gif](peg_insertion/green_peg/taskframe_run1.gif)
+- [peg_insertion/green_peg_blue_box/taskframe_run1.gif](peg_insertion/green_peg_blue_box/taskframe_run1.gif)
+- [peg_insertion/larger_peg/taskframe_run1.gif](peg_insertion/larger_peg/taskframe_run1.gif)
 - [peg_insertion/plain/ours_run1.gif](peg_insertion/plain/ours_run1.gif)
 - [peg_insertion/plain/taskframe_run1.gif](peg_insertion/plain/taskframe_run1.gif)
-- [peg_insertion/visual_blue_box/ours_run1.gif](peg_insertion/visual_blue_box/ours_run1.gif)
-- [peg_insertion/visual_blue_box/ours_run2.gif](peg_insertion/visual_blue_box/ours_run2.gif)
-- [peg_insertion/visual_blue_box/taskframe_run1.gif](peg_insertion/visual_blue_box/taskframe_run1.gif)
+- [peg_insertion/smaller_peg/taskframe_run1.gif](peg_insertion/smaller_peg/taskframe_run1.gif)
 
 ## Press alarm clock unseen
 
